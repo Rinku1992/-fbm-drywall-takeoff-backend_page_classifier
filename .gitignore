@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# GCP service account keys
+prj-*-*.json
+*-service-account*.json
+service-account*.json
+
+# Model weights & checkpoints (too large for Git; use external storage)
+*.safetensors
+*.bin
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+
+# Geo / large data
+*.mmdb
+
+# IDE / tooling
+.claude/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Build artifacts
+dist/
+build/
+*.log
